@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abidh &amp; Farzeena | Wedding Reception</title>
+<meta name="description" content="Together with our families, we warmly invite you to celebrate the wedding reception of Abidh and Farzeena on 17 January 2027 at S.A.M Palace Convention Center, Muthulliyal.">
+<meta name="theme-color" content="#F8F5ED">
+<link rel="canonical" href="https://abidh-farzeena.vercel.app/">
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<link rel="apple-touch-icon" href="assets/images/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abidh &amp; Farzeena | Wedding Reception">
+<meta property="og:description" content="Together with our families, we warmly invite you to celebrate the wedding reception of Abidh and Farzeena on 17 January 2027 at S.A.M Palace Convention Center, Muthulliyal.">
+<meta property="og:url" content="https://abidh-farzeena.vercel.app/">
+<meta property="og:image" content="https://abidh-farzeena.vercel.app/assets/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Abidh &amp; Farzeena | Wedding Reception">
+<meta name="twitter:description" content="Join us for the wedding reception of Abidh and Farzeena on 17 January 2027.">
+<meta name="twitter:image" content="https://abidh-farzeena.vercel.app/assets/images/og.jpg">
+<link rel="preload" as="image" href="assets/images/door-closed.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/images/door-open.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ============ OPENING + HERO (one continuous stage) ============ -->
+<header class="hero" id="hero">
+  <div class="stage" id="stage">
+    <img class="frame frame-open" src="assets/images/door-open.webp" alt="" width="720" height="1280" decoding="async">
+    <video class="frame frame-vid" id="vid" poster="assets/images/door-closed.webp" muted playsinline webkit-playsinline preload="auto" aria-hidden="true">
+      <source src="assets/video/door-opening.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content" id="heroContent">
+      <img class="hero-mono hrev" style="--d:.1s" src="assets/images/monogram.webp" alt="Abidh and Farzeena monogram" width="72" height="72">
+      <p class="kicker hrev" style="--d:.5s">Together with<br>our families</p>
+      <h1 class="names">
+        <span class="hrev" style="--d:.9s">Abidh</span>
+        <em class="amp hrev" style="--d:1.3s">&amp;</em>
+        <span class="hrev" style="--d:1.6s">Farzeena</span>
+      </h1>
+      <p class="hero-sub hrev" style="--d:2.1s">Wedding Reception</p>
+      <p class="hero-date hrev" style="--d:2.5s"><span>Sunday</span><strong>17 January 2027</strong></p>
+    </div>
+    <a class="scroll-ind hrev" style="--d:3.1s" href="#blessing" aria-label="Scroll to invitation"><span></span></a>
+
+    <button class="open-btn" id="openBtn" type="button">Open Invitation</button>
+    <button class="skip-btn" id="skipBtn" type="button">Skip intro</button>
+  </div>
+</header>
+
+<main class="site" id="site">
+
+  <!-- Blessing -->
+  <section class="paper blessing" id="blessing">
+    <img class="bismillah" data-reveal data-parallax src="assets/images/bismillah.webp" alt="Bismillah ar-Rahman ar-Rahim" width="1086" height="362" loading="lazy">
+    <div class="divider" data-reveal style="--d:.3s"><i></i></div>
+    <blockquote data-reveal style="--d:.5s">
+      <p class="verse">“And He placed between you affection and mercy.”</p>
+      <cite>— Surah Ar-Rum, 30:21</cite>
+    </blockquote>
+  </section>
+
+  <!-- Invitation -->
+  <section class="paper invite">
+    <p class="serif-lg" data-reveal>With the blessings of Allah<br>and together with our beloved families,</p>
+    <p class="invite-body" data-reveal style="--d:.2s">We cordially invite you to grace the occasion of our wedding reception and share in the joy of this beautiful new beginning.</p>
+    <div class="divider short" data-reveal style="--d:.4s"><i></i></div>
+    <p class="invite-body soft" data-reveal style="--d:.5s">Your presence and prayers will make our celebration truly special.</p>
+  </section>
+
+  <!-- Families -->
+  <section class="patterned families" aria-labelledby="famTitle">
+    <p class="label" id="famTitle" data-reveal>Our Families</p>
+    <div class="fam-grid" id="famGrid"></div>
+  </section>
+
+  <!-- Reception — main highlight -->
+  <section class="paper reception" id="reception">
+    <div class="arch" data-reveal data-parallax>
+      <img src="assets/images/arch.webp" alt="" width="1058" height="1487" loading="lazy">
+      <div class="arch-inner">
+        <p class="label">You are cordially invited</p>
+        <h2>Wedding<br>Reception</h2>
+        <div class="divider short"><i></i></div>
+        <p class="r-wd" data-t="reception.weekday">Sunday</p>
+        <p class="r-day" data-t="reception.day">17</p>
+        <p class="r-my" data-t="reception.monthYear">January 2027</p>
+        <p class="r-venue"><strong data-t="reception.venue.name">S.A.M Palace Convention Center</strong><span data-t="reception.venue.place">Muthulliyal</span></p>
+        <p class="r-time" id="rTime" hidden></p>
+      </div>
+    </div>
+    <p class="serif-md" data-reveal>We look forward to celebrating with you.</p>
+    <div class="actions" data-reveal style="--d:.2s">
+      <a class="btn" id="dirBtn" href="#" target="_blank" rel="noopener" hidden>Get Directions</a>
+      <button class="btn" id="calBtn" type="button">Add to Calendar</button>
+    </div>
+  </section>
+
+  <!-- Countdown -->
+  <section class="paper countdown" aria-labelledby="cdTitle">
+    <p class="label" id="cdTitle" data-reveal>Counting down to our celebration</p>
+    <div class="cd" id="cd" data-reveal style="--d:.2s" role="timer" aria-live="off">
+      <div><b id="cdD">00</b><span>Days</span></div>
+      <div><b id="cdH">00</b><span>Hours</span></div>
+      <div><b id="cdM">00</b><span>Minutes</span></div>
+      <div><b id="cdS">00</b><span>Seconds</span></div>
+    </div>
+    <p class="serif-md cd-done" id="cdDone" hidden>The day we have been waiting for is here.</p>
+  </section>
+
+  <!-- Nikah — understated, informational -->
+  <section class="patterned nikah">
+    <p class="label" data-reveal>The Sacred Beginning</p>
+    <h2 data-reveal style="--d:.15s">Nikah</h2>
+    <p class="n-venue" data-reveal style="--d:.3s"><strong data-t="nikah.venue.name">AH Regency</strong><span data-t="nikah.venue.place">Kanjirakod</span></p>
+    <p class="n-when" id="nWhen" hidden></p>
+    <p class="serif-sm" data-reveal style="--d:.45s">A beautiful beginning, blessed by Allah.</p>
+  </section>
+
+  <!-- Childhood memories: rendered only when assets.childhoodPhoto is set -->
+  <section class="paper memories" id="memories" hidden>
+    <h2 data-reveal>Written in Destiny</h2>
+    <p class="serif-md" data-reveal style="--d:.15s">Two little hearts,<br>one beautiful journey.</p>
+    <div class="mem">
+      <figure class="mem-portrait" id="memPortrait" data-reveal data-parallax style="--d:.3s"><img alt="Abidh and Farzeena as children — Abidh seated in a vintage chair, Farzeena standing beside him holding a bouquet" width="1092" height="953" loading="lazy"></figure>
+      <figure class="mem-polaroid" id="memPolaroid" data-reveal style="--d:.7s"><img alt="Abidh and Farzeena as children in traditional festive attire, a save-the-date keepsake" width="1121" height="1403" loading="lazy"></figure>
+    </div>
+    <figure class="mem-proposal" id="memProposal" data-reveal hidden><img alt="Abidh offering Farzeena a bouquet, in an illustrated keepsake" width="941" height="756" loading="lazy"></figure>
+  </section>
+
+  <!-- Footer -->
+  <footer class="foot">
+    <div class="foot-stage" data-reveal-slow>
+      <img class="foot-mono" src="assets/images/monogram.webp" alt="" width="120" height="120" loading="lazy">
+      <p class="label">With Love &amp; Gratitude</p>
+      <p class="foot-names">Abidh &amp; Farzeena</p>
+      <p class="foot-line">We eagerly await your presence<br>and your heartfelt prayers.</p>
+      <p class="foot-date">17 January 2027</p>
+      <div class="foot-love">
+        <p class="label">With Love</p>
+        <p class="foot-love-names">Ajraaz, Ahraaz, Afnaz</p>
+      </div>
+      <button class="share" id="shareBtn" type="button">Share invitation</button>
+    </div>
+  </footer>
+</main>
+
+<button class="music" id="musicBtn" type="button" aria-label="Mute music" aria-pressed="true" hidden>
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w" d="M16 9a4 4 0 010 6M18.5 6.5a8 8 0 010 11"/><path class="x" d="M16 9l5 6M21 9l-5 6"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
